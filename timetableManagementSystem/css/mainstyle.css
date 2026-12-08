@@ -1,0 +1,6 @@
+.bg-img-contain{
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #fff; /* or your preferred background color */
+}
